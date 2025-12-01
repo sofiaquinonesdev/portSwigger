@@ -1,0 +1,69 @@
+site_name: PortSwigger Academy
+site_description: Rutas de aprendizaje y ejercicios sobre vulnerabilidades web
+site_author: Tu nombre
+
+site_url: https://emtix.dev/roadmap/portswigger-labs
+
+theme: 
+  name: material
+  features:
+    - navigation.sections
+    - navigation.tabs
+    - navigation.expand
+    - content.code.copy
+    - content.tabs.link
+    - search.suggest
+    - search.highlight
+    - toc.integrate
+  palette: 
+     # Dark Mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Dark mode
+      primary: indigo
+      accent: blue
+
+    # Light Mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Light mode
+      primary: indigo
+      accent: blue
+  markdown_extensions:
+    - admonition
+    - toc:
+      permalink: true
+    - tables
+    - footnotes
+    - def_list
+    - attr_list
+    - md_in_html
+    - pymdownx.highlight
+    - pymdownx.inlinehilite
+    - pymdownx.superfences
+    - pymdownx.tabbed:
+      alternate_style: true
+    - pymdownx.details
+
+  nav:
+    - Inicio: index.md
+
+    - Learning Paths:
+      - Introducción: learning-paths
+      - Web Cache Deception: learning-paths/web-cache-deception.md
+      - Auth Vulnerabilities: learning-paths/auth-vulnerabilities.md
+      - SSRF: learning-paths/ssrf.md
+      - Prototype Pollution: learning-paths/prototype-pollution.md
+      - Clickjacking: learning-paths/clickjacking.md
+
+    - Ejercicios:
+      - Introducción: ejercicios/index.md
+      - Web Cache Deception:
+          - Ejercicio 1: ejercicios/web-cache-deception/ejercicio1.md
+          - Ejercicio 2: ejercicios/web-cache-deception/ejercicio2.md
+      - SSRF:
+          - Ejercicio 1: ejercicios/ssrf/ejercicio1.md
